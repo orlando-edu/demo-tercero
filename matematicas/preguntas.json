@@ -1,0 +1,59 @@
+[
+  {
+    "id": 1,
+    "unidad": "Unidad 1: Sistemas de Números",
+    "categoria": "Números Naturales",
+    "dificultad": "Fácil",
+    "pregunta": "¿Qué es el conjunto de los números naturales y cuáles son sus propiedades básicas?",
+    "opciones": [
+      "Es el conjunto N = {1, 2, 3, 4, ...}, es infinito, ordenado y tiene un primer elemento.",
+      "Es el conjunto de números que incluye negativos, fracciones y decimales.",
+      "Es un conjunto finito que no posee un primer elemento definido.",
+      "Son únicamente los números pares utilizados para el conteo decimal."
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "Es el conjunto de los números que usamos para contar: N = {1, 2, 3, 4, ...}.",
+    "respuesta_ampliada": {
+      "teoria": "Se utiliza para contar elements. Decimos que es 'discreto' porque entre dos números naturales consecutivos (como el 4 y el 5) no existe ningún otro número natural.",
+      "ejemplo": "El sucesor de 1.099 es 1.100. El antecesor de 50 es 49. Entre el 7 y el 8 no existe ningún otro número natural."
+    }
+  },
+  {
+    "id": 2,
+    "unidad": "Unidad 1: Sistemas de Números",
+    "categoria": "Jerarquía de Operaciones",
+    "dificultad": "Difícil",
+    "pregunta": "¿Cuál es la jerarquía correcta para resolver operaciones combinadas algebraicas?",
+    "opciones": [
+      "1º Sumas y restas, 2º Multiplicaciones y divisiones, 3º Potencias y raíces, 4º Paréntesis.",
+      "1º Paréntesis y signos de agrupación, 2º Potencias y raíces, 3º Multiplicaciones y divisiones, 4º Sumas y restas.",
+      "Se resuelve siempre de derecha a izquierda sin importar el tipo de operación.",
+      "1º Potencias, 2º Paréntesis, 3º Sumas, 4º Divisiones y multiplicaciones."
+    ],
+    "correcta": 1,
+    "respuesta_resumida": "El orden correcto es: 1º Paréntesis; 2º Potencias y raíces; 3º Multiplicaciones y divisiones; 4º Sumas y restas.",
+    "respuesta_ampliada": {
+      "teoria": "Las sumas y las restas que están fuera de los paréntesis separan la expresión en términos independientes. Estos términos se deben resolver por separado antes de realizar las sumas y restas finales de izquierda a derecha.",
+      "ejemplo": "En 12 + 4 * 3^2 - 10 / 2, primero la potencia: 3^2 = 9. Luego multiplicaciones y divisiones: 4 * 9 = 36 y 10 / 2 = 5. Queda: 12 + 36 - 5 = 43."
+    }
+  },
+  {
+    "id": 3,
+    "unidad": "Unidad 1: Sistemas de Números",
+    "categoria": "Propiedades del Producto",
+    "dificultad": "Medio",
+    "pregunta": "¿Qué establece la propiedad distributiva de la multiplicación respecto de la suma y la resta?",
+    "opciones": [
+      "Que cambiar el orden de los factores no altera el resultado final del producto.",
+      "Que multiplicar un número por una suma es igual a multiplicar ese número por cada sumando y luego sumar los resultados.",
+      "Que al agrupar los factores de distintas maneras el producto se mantiene constante.",
+      "Que cualquier número multiplicado por cero da como resultado cero."
+    ],
+    "correcta": 1,
+    "respuesta_resumida": "Establece que multiplicar un número por una suma o resta es lo mismo que multiplicar ese número por cada parte por separado.",
+    "respuesta_ampliada": {
+      "teoria": "Nos permite quitar los paréntesis multiplicando el factor de afuera por cada uno de los números que están adentro, manteniendo el signo de suma o resta.",
+      "ejemplo": "5 * (20 + 4) = 5 * 20 + 5 * 4 = 100 + 20 = 120."      
+    }
+  }
+]

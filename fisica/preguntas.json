@@ -1,0 +1,59 @@
+[
+  {
+    "id": 1,
+    "unidad": "Unidad 1: Magnitudes Físicas y Sistema Internacional",
+    "categoria": "Concepto de Magnitud Físicas",
+    "dificultad": "Fácil",
+    "pregunta": "¿Qué es una magnitud física en las ciencias naturales?",
+    "opciones": [
+      "Toda propiedad de un cuerpo o sistema que se puede medir cuantitativamente.",
+      "El valor numérico absoluto asignado a una cualidad estética.",
+      "Una propiedad puramente cualitativa como el sabor o la belleza.",
+      "El instrumento utilizado para tomar mediciones en el laboratorio."
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "Es toda propiedad que se puede medir cuantitativamente.",
+    "respuesta_ampliada": {
+      "teoria": "Las magnitudes físicas son cualidades o propiedades de los sistemas materiales que pueden ser expresadas mediante un número y una unidad de medida.",
+      "ejemplo": "La masa (kg), la longitud (m) y la temperatura (K) son magnitudes físicas."
+    }
+  },
+ {
+    "id": 2,
+    "unidad": "Unidad 1: Magnitudes Físicas y Sistema Internacional",
+    "categoria": "Magnitudes Escalares y Vectoriales",
+    "dificultad": "Medio",
+    "pregunta": "¿Qué diferencia a una magnitud vectorial de una magnitud escalar?",
+    "opciones": [
+      "Además de módulo y unidad, requiere dirección y sentido para quedar completamente definida.",
+      "Solo requiere un valor numérico positivo sin necesidad de unidad de medida.",
+      "Se puede medir únicamente utilizando instrumentos graduados de laboratorio.",
+      "Es siempre constante en cualquier sistema de referencia que se utilice."
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "Requiere módulo, unidad, dirección y sentido.",
+    "respuesta_ampliada": {
+      "teoria": "Las magnitudes escalares quedan definidas por un número y su unidad (ej. masa, tiempo). Las vectoriales necesitan indicar hacia dónde actúan (ej. fuerza, velocidad).",
+      "ejemplo": "Decir 'aplicar 10 N hacia el norte' es una magnitud vectorial."
+    }
+  },
+ {
+    "id": 3,
+    "unidad": "Unidad 5: Estática y Dinámica de Fluidos",
+    "categoria": "Principio de Bernoulli",
+    "dificultad": "Difícil",
+    "pregunta": "¿Qué expresa el Principio de Bernoulli en la dinámica de fluidos ideales?",
+    "opciones": [
+      "Que en un fluido en régimen estacionario, las zonas de mayor velocidad del fluido corresponden a menores presiones estáticas.",
+      "Que la presión es siempre idéntica en cualquier punto de una tubería horizontal.",
+      "Que la densidad de un líquido varía directamente con la temperatura externa.",
+      "Que el empuje hidrostático depende de la forma del recipiente."
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "A mayor velocidad del fluido, menor presión estática.",
+    "respuesta_ampliada": {
+      "teoria": "Es una consecuencia de la conservación de la energía aplicada a los fluidos (P + 1/2*ρ*v² + ρ*g*h = constante).",
+      "ejemplo": "Explica la sustentación de las alas de los aviones y el funcionamiento de un atomizador de perfume."   
+    }
+  }
+]

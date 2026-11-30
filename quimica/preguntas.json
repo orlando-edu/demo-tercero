@@ -1,0 +1,59 @@
+[
+  {
+    "id": 1,
+    "unidad": "Unidad 1: Introducción a la Química y la Materia",
+    "categoria": "Concepto de Química y Materia",
+    "dificultad": "Fácil",
+    "pregunta": "¿Qué propiedad fundamental define a todo aquello que se considera materia en el universo?",
+    "opciones": [
+      "Poseer masa y ocupar un lugar en el espacio.",
+      "Emitir radiación electromagnética de forma continua.",
+      "Carecer por completo de inercia y volumen propio.",
+      "Encontrarse exclusivamente en estado sólido cristalino."
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "Poseer masa y ocupar un lugar en el espacio.",
+    "respuesta_ampliada": {
+      "teoria": "En física y química, la materia se define como todo componente del universo que tiene masa (cantidad de sustancia) y volumen (extensión espacial), siendo perceptible directa o indirectamente por nuestros sentidos o instrumentos.",
+      "ejemplo": "El agua de un vaso, el aire dentro de un neumático y una roca son ejemplos de materia; en cambio, la luz, el calor o las ondas de radio son formas de energía."
+    }
+  },
+   {
+    "id": 2,
+    "unidad": "Unidad 1: Introducción a la Química y la Materia",
+    "categoria": "Fenómenos Físicos y Químicos",
+    "dificultad": "Medio",
+    "pregunta": "¿Por qué la electrólisis del agua para descomponerla en hidrógeno y oxígeno es un fenómeno químico?",
+    "opciones": [
+      "Porque solo cambia el estado físico de agregación sin alterar las moléculas.",
+      "Porque utiliza corriente eléctrica para romper enlaces covalentes y generar sustancias nuevas.",
+      "Porque congela el agua instantáneamente formando bloques de hielo.",
+      "Porque no hay intercambio energético involucrado."
+    ],
+    "correcta": 1,
+    "respuesta_resumida": "Porque utiliza corriente eléctrica para romper enlaces covalentes y generar sustancias nuevas.",
+    "respuesta_ampliada": {
+      "teoria": "La electrólisis rompe los enlaces químicos del compuesto agua ($H_2O$) mediante energía eléctrica, separándola en sus elementos constitutivos simples ($H_2$ y $O_2$).",
+      "ejemplo": "Los gases obtenidos poseen propiedades químicas y físicas completamente diferentes a las del agua líquida original."
+    }
+  },
+   {
+    "id": 200,
+    "unidad": "Unidad 3: Sustancias Puras y Soluciones",
+    "categoria": "Sustancias Puras y Compuestos",
+    "dificultad": "Difícil",
+    "pregunta": "¿Cómo se denomina al fenómeno mediante el cual un compuesto sólido iónico absorbe humedad del aire ambiental hasta disolverse en el agua absorbida formando una solución líquida?",
+    "opciones": [
+      "Delicuescencia.",
+      "Eflorescencia.",
+      "Alotropía.",
+      "Sublimación inversa."
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "Delicuescencia.",
+    "respuesta_ampliada": {
+      "teoria": "Las sustancias delicuescentes tienen una afinidad tan elevada por el vapor de agua atmosférico que forman una solución saturada cuya presión de vapor es menor que la presión parcial del vapor de agua en el aire, absorbiendo humedad continuamente.",
+      "ejemplo": "El cloruro de calcio ($CaCl_2$) y el hidróxido de sodio ($NaOH$) en lentejas son sustancias altamente delicuescentes que deben guardarse en frascos herméticos."   
+    }
+  }
+]
