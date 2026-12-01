@@ -1,4 +1,4 @@
-const CACHE_NAME = 'demo-exactas-pack1-v1';
+const CACHE_NAME = 'demo-exactas-pack3-v1';
 
 const ASSETS_TO_CACHE = [
   './',
